@@ -111,7 +111,7 @@ gear --bfile Arab295Line --xld --xld-alg 0 --out Arab295Line
 # X-LDR
 gear --bfile Arab295Line --xld --xld-alg 1 --iter 200 --out Arab295Line
 ```
-For X-LD or X-LDR findings, we provide a R function <a href="https://github.com/gc5k/proEigenGWAS/blob/master/Visualization.R" target="_blank"> here </a> for users to visualization results. 
+For X-LD or X-LDR findings, we provide a R function <a href="https://github.com/gc5k/gear2/blob/master/Visualization.R" target="_blank"> here </a> for users to visualization results. 
 
 ```
 ## Usage
