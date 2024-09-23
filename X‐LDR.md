@@ -1,0 +1,1 @@
+Randomized implementation for cross linkage disequilibrium (X-LDR)
