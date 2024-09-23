@@ -12,4 +12,4 @@ Welcome to the **GEAR** (**GE**netic **A**nalysis **R**epository) wiki!
 4. [Randomized estimation for effective number of markers](https://github.com/gc5k/gear2/wiki/Rand-ME)
 5. [fast PCA](https://github.com/gc5k/gear2/wiki/proPCA)
 6. [encG-reg](https://github.com/gc5k/gear2/wiki/encG-reg)
-7. [Rand-HE single trait](https://github.com/gc5k/gear2/wiki/RandHE-single)
+7. [RHE-reg single trait](https://github.com/gc5k/gear2/wiki/RandHE-single)
