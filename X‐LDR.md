@@ -68,8 +68,8 @@ In the output example.xld or example.xldr, it contains fields
 | SNPj | Number of SNPs on tag j |
 | rsq | Intra-*c* or inter-*c* LD |
 | sd | Standard deviation for intra-*c* or inter-*c* LD |
-| pval | Whether intra- or inter-*c* LD is significantly greater than 0 (to prevent false positives from multiple tests, all p-values are recommended to perform Bonferroni correction)|
-| psq | Intra-*c* or inter-*c* LD approximate to PLINK|
+| pval | Whether intra- or inter-*c* LD is significantly greater than 0 (to prevent false positives from multiple tests, all p-values are recommended to perform Bonferroni correction) |
+| psq | Intra-c or inter-c LD approximate to calculated by PLINK |
 
 It may occur that the rsq (psq) is negative due to sampling variance.
 
