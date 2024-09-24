@@ -50,5 +50,5 @@ Here Arab295Line for the prefix, 10 for the threads and 0 (1) for the X-LD (X-LD
 
 **The output**
 <center class="half">
-    <img src="https://github.com/Zhutn/proEigenGWAS/blob/main/Atlas.png" width="49%" />
+    <img src="https://github.com/Zhutn/proEigenGWAS/blob/main/Atlas.png" width="99%" />
 </center>
