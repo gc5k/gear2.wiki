@@ -33,13 +33,13 @@ gear --bfile example --xld --xld-alg 1 --iter 200 --out example
 gear --bfile example --xld --xld-alg 1 --iter 200 --seed 2022 --out example
 ```
 
-Two-step method for X-LDR (**reduce memory consumption**)
+**Two-step method for X-LDR (reduce memory consumption)**
 ```
 gear --bfile example --xld --xld-alg 1 --xld-stage --iter 200 --out example
 gear --bfile example --xld --xld-alg 1 --xld-list example.xxz.list --out example
 ```
 
-An example for snp-tag (see Arab_snp_tag.txt in example)
+**An example for snp-tag (see Arab_snp_tag.txt in example)**
 ```
 # one-step method
 gear --xld --xld-alg 1 --bfile ArabLine295 --snp-tag Arab_snp_tag.txt --iter 200 --out ArabLine295
@@ -48,7 +48,7 @@ gear --xld --xld-alg 1 --bfile ArabLine295 --xld-stage --iter 200 --out ArabLine
 gear --xld --xld-alg 1 --bfile ArabLine295 --xld-list ArabLine295.list --out ArabLine295
 ```
 
-An example for block-wise X-LDR (specify a chromosome first)
+**An example for block-wise X-LDR (specify a chromosome first)**
 ```
 gear --xld --bfile Arab295Line --xld-alg 1 --block-num 10 --chr 1 --out Arab_chr1_block_num10
 gear --xld --bfile Arab295Line --xld-alg 1 --block-snps 1000 --chr 1 --out Arab_chr1_block_snps1k
@@ -69,6 +69,7 @@ In the output example.xld or example.xldr, it contains fields
 | rsq | Intra-*c* or inter-*c* LD |
 | sd | Standard deviation for intra-*c* or inter-*c* LD |
 | pval | Whether intra- or inter-*c* LD is significantly greater than 0 (to prevent false positives from multiple tests, all p-values are recommended to perform Bonferroni correction)|
+| psq | Intra-*c* or inter-*c* LD approximate to PLINK|
 
 It may occur that the rsq (psq) is negative due to sampling variance.
 
