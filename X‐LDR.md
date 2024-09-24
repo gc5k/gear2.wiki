@@ -11,20 +11,13 @@
 
 * `--xld` master option for X-LD and X-LDR. 
 
-**Common options for X-LD and X-LDR**
+**Common options are the same as X-LD**
 
-* `--bfile` specify the root of genotype files in plink binary format.
 
+**Specific options for X-LDR**
 * `--xld-alg` 0 for deterministic algorithm (X-LD), 1 for stochastic algorithm (X-LDR) (default, 0).
 
-* `--out` specify the root for output files.
 
-* `--threads` thread number (default, 1).
-
-* `--inbred` specify population type as inbreeding.
-
-* `--adj-var` 0 for observed variance, 1 for expected variance 2pq (or 4pq if the population type is specified as inbreeding) (default, 0).
-* `--maf` minor allele frequency cutoff (default, 0.01).
 
 * `--iter` iteration for randomization (default, 5).
 
