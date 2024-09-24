@@ -43,5 +43,7 @@ For X-LD or X-LDR findings, we provide a demo <a href="https://github.com/gc5k/g
 # For X-LD
 bash XLD.sh Arab295Line 10 0
 # For X-LDR
-bash XLD.sh Arab295Line 10 0
+bash XLD.sh Arab295Line 10 1
 ```
+
+Here Arab295Line for the prefix, 10 for the threads and 0 (1) for the X-LD (X-LDR) alogrithm.
