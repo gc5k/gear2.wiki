@@ -1,6 +1,6 @@
 **Application in 295 *Arabidopsis thaliana* inbred lines**
 
-**Scenario 1：Decompose genomic LD into 5 intra-chromosomal and 10 inter-chromosomal LD components**
+**1 Visualization：Decompose genomic LD into 5 intra-chromosomal and 10 inter-chromosomal LD components**
 
 ```
 # X-LD
