@@ -47,3 +47,8 @@ bash XLD.sh Arab295Line 10 1
 ```
 
 Here Arab295Line for the prefix, 10 for the threads and 0 (1) for the X-LD (X-LDR) alogrithm.
+
+** The output **
+<center class="half">
+    <img src="https://github.com/huangxin0221/X-LD/blob/main/example.X-LD.png" width="49%" /><img src="https://github.com/huangxin0221/X-LD/blob/main/example.X-LD-Scaled.png" width="49%"/>
+</center>
