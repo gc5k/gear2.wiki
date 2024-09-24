@@ -31,4 +31,11 @@ X_LD_Visualization(input = "/**PATH**/example.xldr",output = "/**PATH**/example"
     <img src="https://github.com/huangxin0221/X-LD/blob/main/example.X-LD.png" width="49%" /><img src="https://github.com/huangxin0221/X-LD/blob/main/example.X-LD-Scaled.png" width="49%"/>
 </center>
 
+**Atlas (II)：High-resolution LD illustration and Norm I&Norm II patterns for *Arabidopsis thaliana* **
 
+```
+# X-LD
+gear --bfile Arab295Line --xld --xld-alg 0 --out Arab295Line
+# X-LDR
+gear --bfile Arab295Line --xld --xld-alg 1 --iter 200 --out Arab295Line
+```
