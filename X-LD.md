@@ -11,7 +11,7 @@
 
 * `--xld` master option for X-LD. 
 
-**Common options for X-LD**
+**Common options**
 
 * `--bfile` specify the root of genotype files in plink binary format.
 
