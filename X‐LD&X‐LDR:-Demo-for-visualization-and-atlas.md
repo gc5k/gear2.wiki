@@ -28,7 +28,7 @@ X_LD_Visualization(input = "/**PATH**/example.xldr",output = "/**PATH**/example"
 # 6. Output (two pdf files example.pdf and example.Scaled.pdf will generated)
 ```
 <center class="half">
-    <img src="https://github.com/Zhutn/proEigenGWAS/blob/main/Atlas.png" width="49%" /><img src="https://github.com/huangxin0221/X-LD/blob/main/example.X-LD-Scaled.png" width="49%"/>
+    <img src="https://github.com/huangxin0221/X-LD/blob/main/example.X-LD.png" width="49%" /><img src="https://github.com/huangxin0221/X-LD/blob/main/example.X-LD-Scaled.png" width="49%"/>
 </center>
 
 ***
@@ -50,5 +50,5 @@ Here Arab295Line for the prefix, 10 for the threads and 0 (1) for the X-LD (X-LD
 
 **The output**
 <center class="half">
-    <img src="https://github.com/huangxin0221/X-LD/blob/main/example.X-LD.png" width="49%" /><img src="https://github.com/huangxin0221/X-LD/blob/main/example.X-LD-Scaled.png" width="49%"/>
+    <img src="https://github.com/Zhutn/proEigenGWAS/blob/main/Atlas.png" width="49%" />
 </center>
