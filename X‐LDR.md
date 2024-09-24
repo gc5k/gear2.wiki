@@ -13,11 +13,8 @@
 
 **Common options are the same as X-LD**
 
-
 **Specific options for X-LDR**
 * `--xld-alg` 0 for deterministic algorithm (X-LD), 1 for stochastic algorithm (X-LDR) (default, 0).
-
-
 
 * `--iter` iteration for randomization (default, 5).
 
@@ -72,11 +69,8 @@ In the output example.xld or example.xldr, it contains fields
 | rsq | Intra-*c* or inter-*c* LD |
 | sd | Standard deviation for intra-*c* or inter-*c* LD |
 | pval | Whether intra- or inter-*c* LD is significantly greater than 0 (to prevent false positives from multiple tests, all p-values are recommended to perform Bonferroni correction)|
-| rsq_s | Scaled intra-*c* or inter-*c* LD |
-| sd_s | Standard deviation for scaled intra-*c* or inter-*c* LD |
-| pval_s | Whether scaled intra- or inter-*c* LD is significantly greater than 0 (to prevent false positives from multiple tests, all p-values are recommended to perform Bonferroni correction)|
 
-It may occur that the scaled rsq (rsq_s) is negative due to sampling variance, then rsq_s = -1, sd_s = -1 pval_s = NA.
+It may occur that the rsq (psq) is negative due to sampling variance.
 
 ***
 **Application in 295 *Arabidopsis thaliana* inbred lines**
