@@ -57,7 +57,7 @@ In the output example.xld or example.xldr, it contains fields
 | Tagj | Tag j ID |
 | SNPj | Number of SNPs on tag j |
 | rsq | Intra-*c* or inter-*c* LD |
-| psq | Intra-*c* or inter-*c* LD approximate to which calculated by PLINK|
+| psq | Intra-*c* or inter-*c* LD approximate to calculated by PLINK|
 
 
 It may occur that the rsq (psq) is negative due to sampling variance.
