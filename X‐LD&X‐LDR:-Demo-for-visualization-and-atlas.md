@@ -35,6 +35,7 @@ X_LD_Visualization(input = "/**PATH**/example.xldr",output = "/**PATH**/example"
 
 **Atlas (II): High-resolution LD illustration and Norm I&Norm II patterns**
 
+For X-LD or X-LDR findings, we provide a demo <a href="https://github.com/gc5k/gear2/blob/master/Visualization.R" target="_blank"> here </a> for users to acquire the high-resolution LD illustration and Norm I&Norm II patterns of their interested population.
 ```
 # X-LD
 gear --bfile Arab295Line --xld --xld-alg 0 --out Arab295Line
