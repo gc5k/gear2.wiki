@@ -2,7 +2,7 @@
 
 **X-LDR** is a stochastic algorithm and is suitable for biobank-scale sample sizes (n > 10<sup>4</sup>).  
 
-****Citation**:** Tianneng Zhu, et al, An Atlas of Linkage Disequilibrium Across Species.  
+****Citation**:** Tianneng Zhu, et al, **An Atlas of Linkage Disequilibrium Across Species** [bioRxiv]( https://biorxiv.org/cgi/content/short/2024.09.24.614726v1).
 
 ***
 
