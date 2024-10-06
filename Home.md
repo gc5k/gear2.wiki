@@ -7,7 +7,7 @@ Welcome to the **GEAR** (**GE**netic **A**nalysis **R**epository) wiki!
 ***
 
 1. [EigenGWAS](https://github.com/gc5k/gear2/wiki/EigenGWAS)
-2. [Cross linkage disequilibrium (X-LD)](https://github.com/gc5k/gear2/wiki/X-LD)
+2. [Cross linkage disequilibrium (X-LD)](https://github.com/gc5k/gear2/wiki/X%E2%80%90LD)
 3. [Randomized cross linkage disequilibrium (X-LDR)](https://github.com/gc5k/gear2/wiki/X%E2%80%90LDR)
 4. [Randomized estimation for effective number of markers](https://github.com/gc5k/gear2/wiki/Rand-ME)
 5. [fast PCA](https://github.com/gc5k/gear2/wiki/proPCA)
