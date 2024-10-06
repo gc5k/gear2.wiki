@@ -2,7 +2,7 @@
 
 **X-LD** is a deterministic algorithm and is suitable for small sample sizes (n < 10<sup>4</sup>).
 
-****Citation**:** Xin Huang, et al, Genomic-scale linkage disequilibrium component analysis across species.  
+****Citation**:** Xin Huang, et al, Genomic-scale linkage disequilibrium component analysis across species, [eLife, 2023, 12:90636](https://elifesciences.org/articles/90636).
  
 ***
 
