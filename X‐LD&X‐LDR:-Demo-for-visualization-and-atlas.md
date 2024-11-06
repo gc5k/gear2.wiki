@@ -23,12 +23,12 @@ soucrce("/**PATH**/Visualization.R")
 # output: the output prefix along with the path where the results will be stored.
 # significant: defalut FALSE (if TRUE, significance will be added to the graph. * and ** refer to statistically significant and extremely significant LD compared to 0).
 # 5. Examples
-X_LD_Visualization(input = "/**PATH**/example.xld",output = "/**PATH**/example",significant=FALSE)
-X_LD_Visualization(input = "/**PATH**/example.xldr",output = "/**PATH**/example",significant=TRUE)
-# 6. Output (two pdf files example.pdf and example.Scaled.pdf will generated)
+X_LD_Visualization(input = "/**PATH**/example.xld",output = "/**PATH**/example")
+X_LD_Visualization(input = "/**PATH**/example.xldr",output = "/**PATH**/example")
+# 6. Output (one pdf files example.pdf will generated)
 ```
 <center class="half">
-    <img src="https://github.com/huangxin0221/X-LD/blob/main/example.X-LD.png" width="49%" /><img src="https://github.com/huangxin0221/X-LD/blob/main/example.X-LD-Scaled.png" width="49%"/>
+    <img src="https://github.com/huangxin0221/X-LD/blob/main/example.X-LD.png" width="100%" />
 </center>
 
 ***
