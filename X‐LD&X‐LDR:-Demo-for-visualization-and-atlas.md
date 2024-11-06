@@ -21,15 +21,12 @@ soucrce("/**PATH**/Visualization.R")
 # 4. Options
 # input: X-LD or X-LDR results (example.xld/example.xldr).
 # output: the output prefix along with the path where the results will be stored.
-# significant: defalut FALSE (if TRUE, significance will be added to the graph. * and ** refer to statistically significant and extremely significant LD compared to 0).
+
 # 5. Examples
 X_LD_Visualization(input = "/**PATH**/example.xld",output = "/**PATH**/example")
 X_LD_Visualization(input = "/**PATH**/example.xldr",output = "/**PATH**/example")
 # 6. Output (one pdf files example.pdf will generated)
 ```
-<center class="half">
-    <img src="https://github.com/huangxin0221/X-LD/blob/main/example.X-LD.png" width="100%" />
-</center>
 
 ***
 
